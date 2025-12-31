@@ -40,7 +40,7 @@
     "@typescript-eslint/parser": "^7.6.0",
     "@vercel/webpack-asset-relocator-loader": "1.7.3",
     "css-loader": "^7.1.1",
-    "electron": "~31.2.1",
+    "electron": "~35.7.5",
     "eslint": "^8.56.0",
     "eslint-config-prettier": "^9.1.0",
     "eslint-import-resolver-typescript": "^3.6.1",
@@ -58,7 +58,7 @@
     "typescript": "~5.4.5",
     "vue-loader": "^17.4.2",
     "vue-template-compiler": "^2.7.16",
-    "webpack": "^5.91.0"
+    "webpack": "^5.94.0"
   },
   "dependencies": {
     "@fastify/cors": "^9.0.1",
